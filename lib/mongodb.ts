@@ -1,6 +1,8 @@
 import { MongoClient, type Db } from "mongodb"
 
-const MONGO_URI = "mongodb+srv://Priteesingh:priteesingh2003@priteeassignment.s80kut0.mongodb.net/Visualizer"
+const MONGO_URI = "mongodb+srv://hunter_vikas:vikas_hunter007@mahakal.isw80q6.mongodb.net/Visualizer"
+
+
 
 if (!MONGO_URI) {
   throw new Error("Please define the MONGO_URI environment variable")

@@ -82,3 +82,10 @@ This project fulfills all requirements:
 - ✅ Live deployment ready
 
 Built with modern web technologies and best practices for a seamless user experience.
+
+
+mongodb+srv://hunter_vikas:vikas_hunter007@mahakal.isw80q6.mongodb.net/
+
+
+
+

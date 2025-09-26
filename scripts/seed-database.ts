@@ -10,7 +10,7 @@ async function main() {
       console.log(`✅ Successfully seeded ${result.count} products`)
       console.log("🎉 Database seeding completed!")
     } else {
-      console.error("❌ Seeding failed:", result.error)
+      //console.error("❌ Seeding failed:", result.error)
       process.exit(1)
     }
   } catch (error) {

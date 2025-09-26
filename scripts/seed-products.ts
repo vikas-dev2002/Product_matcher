@@ -457,7 +457,7 @@ export async function seedProducts() {
     return { success: true, count: result.insertedCount }
   } catch (error) {
     console.error("Error seeding products:", error)
-    return { success: false, error: error.message }
+    return { success: false }
   }
 }
 
